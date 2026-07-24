@@ -1,0 +1,314 @@
+/* RSVP.css */
+.rsvp {
+  background: var(--bg-primary);
+}
+
+.rsvp__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+/* Left info */
+.rsvp__info-img-wrap {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 2rem;
+  height: 260px;
+}
+
+.rsvp__info-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.rsvp__info-img-badge {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background: var(--white);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 1rem;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  line-height: 1.2;
+}
+
+.rsvp__info-img-badge span {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.rsvp__info-img-badge strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--heading);
+  line-height: 1;
+}
+
+.rsvp__contact-title {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--heading);
+  margin-bottom: 1rem;
+}
+
+.rsvp__contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--body-text);
+  margin-bottom: 0.75rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--soft-beige);
+  background: var(--white);
+}
+
+.rsvp__contact-item svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+/* Form */
+.rsvp__form-wrap {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(233, 221, 213, 0.5);
+}
+
+.rsvp__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.rsvp__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.rsvp__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.rsvp__label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--body-text);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.rsvp__label svg {
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+
+.rsvp__input {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--heading);
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--soft-beige);
+  border-radius: var(--radius-sm);
+  background: var(--bg-primary);
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  width: 100%;
+}
+
+.rsvp__input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(196,142,114,0.12);
+}
+
+.rsvp__input.error {
+  border-color: #d9534f;
+  background: rgba(217, 83, 79, 0.03);
+}
+
+.rsvp__select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23C48E72' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.85rem center;
+  padding-right: 2.5rem;
+  cursor: pointer;
+}
+
+.rsvp__textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.rsvp__error {
+  font-size: 0.72rem;
+  color: #d9534f;
+  font-family: var(--font-sans);
+}
+
+/* Radio buttons */
+.rsvp__radio-group {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.rsvp__radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--body-text);
+  cursor: pointer;
+}
+
+.rsvp__radio {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.rsvp__radio-custom {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--soft-beige);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.rsvp__radio:checked + .rsvp__radio-custom {
+  border-color: var(--accent);
+  background: var(--accent);
+  box-shadow: inset 0 0 0 3px var(--white);
+}
+
+/* Submit button */
+.rsvp__submit {
+  width: 100%;
+  justify-content: center;
+  padding: 1rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  margin-top: 0.5rem;
+}
+
+.rsvp__submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Spinner */
+.rsvp__spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: var(--white);
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Success state */
+.rsvp__success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 3rem 2rem;
+  animation: successFade 0.5s ease;
+}
+
+@keyframes successFade {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.rsvp__success-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(196, 142, 114, 0.12);
+  border: 2px solid var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+  animation: iconPop 0.5s ease 0.2s both;
+}
+
+@keyframes iconPop {
+  from { transform: scale(0); }
+  to   { transform: scale(1); }
+}
+
+.rsvp__success-title {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-style: italic;
+  color: var(--heading);
+  margin-bottom: 0.75rem;
+}
+
+.rsvp__success-msg {
+  font-size: 0.9rem;
+  color: var(--body-text);
+  line-height: 1.8;
+  max-width: 340px;
+  margin-bottom: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .rsvp__grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .rsvp__info-img-wrap {
+    height: 220px;
+  }
+}
+
+@media (max-width: 560px) {
+  .rsvp__row {
+    grid-template-columns: 1fr;
+  }
+
+  .rsvp__form-wrap {
+    padding: 1.75rem;
+  }
+}

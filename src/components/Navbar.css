@@ -1,0 +1,225 @@
+/* Navbar.css */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1.25rem 2rem;
+  transition: background 0.4s ease, box-shadow 0.4s ease, padding 0.4s ease;
+  background: transparent;
+}
+
+.navbar--scrolled {
+  background: rgba(255, 253, 249, 0.96);
+  box-shadow: 0 1px 20px rgba(43, 38, 36, 0.08);
+  padding: 0.85rem 2rem;
+  backdrop-filter: blur(12px);
+}
+
+.navbar__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Monogram */
+.navbar__logo {
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.navbar__monogram {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--white);
+  letter-spacing: 0.1em;
+  transition: color 0.4s ease;
+}
+
+.navbar__monogram span {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.navbar--scrolled .navbar__monogram {
+  color: var(--heading);
+}
+
+/* Desktop Links */
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: auto;
+}
+
+.navbar__link {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.88);
+  padding: 0.4rem 0.75rem;
+  border-radius: 50px;
+  transition: var(--transition);
+  position: relative;
+}
+
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 1px;
+  background: var(--accent);
+  transition: width 0.3s ease;
+}
+
+.navbar__link:hover,
+.navbar__link.active {
+  color: var(--accent);
+}
+
+.navbar__link.active::after,
+.navbar__link:hover::after {
+  width: 60%;
+}
+
+.navbar--scrolled .navbar__link {
+  color: var(--body-text);
+}
+
+.navbar--scrolled .navbar__link:hover,
+.navbar--scrolled .navbar__link.active {
+  color: var(--accent);
+}
+
+/* RSVP button */
+.navbar__rsvp {
+  flex-shrink: 0;
+  font-size: 0.7rem;
+  padding: 0.55rem 1.4rem;
+  border-color: rgba(255,255,255,0.7);
+  color: var(--white);
+}
+
+.navbar__rsvp:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--white);
+}
+
+.navbar--scrolled .navbar__rsvp {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.navbar--scrolled .navbar__rsvp:hover {
+  background: var(--accent);
+  color: var(--white);
+}
+
+/* Hamburger */
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px;
+  margin-left: auto;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.navbar__hamburger span {
+  display: block;
+  width: 24px;
+  height: 1.5px;
+  background: var(--white);
+  transition: var(--transition);
+  border-radius: 2px;
+}
+
+.navbar--scrolled .navbar__hamburger span {
+  background: var(--heading);
+}
+
+.navbar__hamburger.open span:nth-child(1) {
+  transform: translateY(6.5px) rotate(45deg);
+}
+.navbar__hamburger.open span:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.navbar__hamburger.open span:nth-child(3) {
+  transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* Mobile Menu */
+.navbar__mobile {
+  display: none;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+  opacity: 0;
+  background: rgba(255, 253, 249, 0.98);
+  backdrop-filter: blur(12px);
+}
+
+.navbar__mobile.open {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.navbar__mobile ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 0;
+  gap: 0.25rem;
+}
+
+.navbar__mobile-link {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--body-text);
+  padding: 0.7rem 2rem;
+  display: block;
+  transition: var(--transition);
+}
+
+.navbar__mobile-link:hover,
+.navbar__mobile-link.active {
+  color: var(--accent);
+}
+
+.navbar__mobile-rsvp {
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .navbar__links,
+  .navbar__rsvp {
+    display: none;
+  }
+
+  .navbar__hamburger {
+    display: flex;
+  }
+
+  .navbar__mobile {
+    display: block;
+  }
+}

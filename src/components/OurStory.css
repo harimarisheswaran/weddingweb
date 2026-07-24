@@ -1,0 +1,230 @@
+/* OurStory.css */
+.story {
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.story__botanical {
+  width: 220px;
+  top: 0;
+  right: 0;
+  transform: rotate(180deg);
+}
+
+/* Grid */
+.story__grid {
+  display: grid;
+  grid-template-columns: 1fr 280px 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+/* Person column */
+.story__person {
+  text-align: center;
+}
+
+.story__person-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.story__role {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.story__name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  font-weight: 400;
+  color: var(--heading);
+  margin-bottom: 0.75rem;
+  font-style: italic;
+}
+
+.story__divider {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.story__divider span:not(.story__divider-icon) {
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: var(--soft-beige);
+}
+
+.story__divider-icon {
+  font-size: 0.6rem;
+  color: var(--accent);
+}
+
+.story__bio {
+  font-size: 0.875rem;
+  color: var(--body-text);
+  line-height: 1.85;
+  max-width: 320px;
+  margin-bottom: 1.5rem;
+}
+
+.story__socials {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.story__social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--soft-beige);
+  border-radius: 50%;
+  color: var(--body-text);
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.story__social-icon:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(196,142,114,0.06);
+  transform: translateY(-2px);
+}
+
+/* Center column */
+.story__center {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story__amp {
+  position: absolute;
+  font-family: var(--font-serif);
+  font-size: 14rem;
+  font-style: italic;
+  color: var(--soft-beige);
+  line-height: 1;
+  z-index: 0;
+  user-select: none;
+  opacity: 0.6;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.story__rings {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story__ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+}
+
+.story__ring--1 {
+  width: 220px;
+  height: 220px;
+  opacity: 0.2;
+}
+
+.story__ring--2 {
+  width: 260px;
+  height: 260px;
+  opacity: 0.1;
+}
+
+.story__photo-wrap {
+  position: relative;
+  z-index: 1;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--white);
+  box-shadow: 0 8px 40px rgba(43,38,36,0.18);
+}
+
+.story__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.5s ease;
+}
+
+.story__photo-wrap:hover .story__photo {
+  transform: scale(1.06);
+}
+
+/* Leaf decorations */
+.story__leaf {
+  position: absolute;
+  width: 70px;
+  opacity: 0.5;
+  z-index: 2;
+}
+
+.story__leaf--tl {
+  top: -10px;
+  left: -15px;
+}
+
+.story__leaf--br {
+  bottom: -10px;
+  right: -15px;
+}
+
+/* Mobile responsive */
+@media (max-width: 900px) {
+  .story__grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .story__person--right {
+    order: 3;
+  }
+
+  .story__center {
+    order: 2;
+  }
+
+  .story__person--left {
+    order: 1;
+  }
+
+  .story__botanical {
+    width: 140px;
+    opacity: 0.025;
+  }
+}
+
+@media (max-width: 600px) {
+  .story__photo-wrap {
+    width: 180px;
+    height: 180px;
+  }
+
+  .story__ring--1 { width: 185px; height: 185px; }
+  .story__ring--2 { width: 215px; height: 215px; }
+}

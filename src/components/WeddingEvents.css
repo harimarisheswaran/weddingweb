@@ -1,0 +1,135 @@
+/* WeddingEvents.css */
+.wedding-events {
+  background: var(--bg-secondary);
+}
+
+.events__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+/* Card */
+.event-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.event-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-6px);
+}
+
+/* Image */
+.event-card__img-wrap {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+}
+
+.event-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.event-card:hover .event-card__img {
+  transform: scale(1.06);
+}
+
+.event-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(43,38,36,0.5) 0%, transparent 60%);
+  transition: opacity 0.3s ease;
+  opacity: 0.6;
+}
+
+.event-card:hover .event-card__overlay {
+  opacity: 1;
+  background: linear-gradient(to top, rgba(43,38,36,0.7) 0%, rgba(43,38,36,0.2) 100%);
+}
+
+.event-card__overlay-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.event-card:hover .event-card__overlay-content {
+  opacity: 1;
+}
+
+.event-card__overlay-label {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.5);
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+}
+
+/* Body */
+.event-card__body {
+  padding: 1.75rem;
+}
+
+.event-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--heading);
+  margin-bottom: 1rem;
+}
+
+.event-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 1.5rem;
+}
+
+.event-card__meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  color: var(--body-text);
+}
+
+.event-card__meta-item svg {
+  color: var(--accent);
+  flex-shrink: 0;
+  font-size: 0.9rem;
+}
+
+.event-card__btn {
+  font-size: 0.72rem;
+  padding: 0.6rem 1.4rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .events__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .events__grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}

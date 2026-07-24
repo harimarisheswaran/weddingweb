@@ -1,0 +1,105 @@
+/* FinalBanner.css */
+.final-banner {
+  position: relative;
+  padding: 9rem 0;
+  overflow: hidden;
+}
+
+.final-banner__bg-wrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.final-banner__bg {
+  position: absolute;
+  inset: -80px 0;
+  will-change: transform;
+}
+
+.final-banner__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.final-banner__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(15, 8, 5, 0.65),
+    rgba(20, 10, 6, 0.72)
+  );
+}
+
+/* Content */
+.final-banner__content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.final-banner__floral {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.final-banner__tagline {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2.5vw, 1.35rem);
+  font-weight: 300;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.9;
+  letter-spacing: 0.03em;
+}
+
+.final-banner__tagline--em {
+  font-style: italic;
+  color: rgba(255,255,255,0.9);
+}
+
+.final-banner__sep {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+  color: var(--accent);
+  font-size: 0.5rem;
+  letter-spacing: 0.8em;
+}
+
+.final-banner__sep span:not(:nth-child(2)) {
+  display: block;
+  width: 80px;
+  height: 1px;
+  background: rgba(255,255,255,0.25);
+}
+
+.final-banner__names {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--white);
+  margin-bottom: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.final-banner__date {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+}
+
+@media (max-width: 600px) {
+  .final-banner {
+    padding: 6rem 0;
+  }
+}

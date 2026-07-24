@@ -1,0 +1,232 @@
+/* Footer.css */
+.footer {
+  background: var(--bg-secondary);
+  position: relative;
+  overflow: hidden;
+  padding: 5rem 0 2.5rem;
+}
+
+.footer__botanical {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+/* Top row */
+.footer__top {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 3.5rem;
+}
+
+/* Brand */
+.footer__brand {
+  text-align: left;
+}
+
+.footer__monogram {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--heading);
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: center;
+  gap: 0.2em;
+  margin-bottom: 0.75rem;
+}
+
+.footer__monogram-amp {
+  font-style: italic;
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.footer__couple {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--heading);
+  margin-bottom: 0.3rem;
+}
+
+.footer__wedding-date,
+.footer__location {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  color: var(--body-text);
+  letter-spacing: 0.06em;
+  line-height: 1.7;
+}
+
+/* Nav */
+.footer__nav-title {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.25rem;
+}
+
+.footer__nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer__nav-link {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--body-text);
+  transition: color 0.25s ease;
+  display: block;
+}
+
+.footer__nav-link:hover {
+  color: var(--accent);
+}
+
+/* Socials */
+.footer__socials {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.footer__social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(196,142,114,0.3);
+  color: var(--body-text);
+  font-size: 0.95rem;
+  transition: var(--transition);
+}
+
+.footer__social-icon:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.footer__social-note {
+  font-size: 0.78rem;
+  color: var(--body-text);
+  line-height: 1.7;
+}
+
+.footer__hashtag {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* Divider */
+.footer__divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.footer__divider span {
+  flex: 1;
+  height: 1px;
+  background: rgba(196,142,114,0.2);
+}
+
+/* Bottom */
+.footer__bottom {
+  text-align: center;
+}
+
+.footer__love-text {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--body-text);
+  margin-bottom: 0.5rem;
+}
+
+.footer__copy {
+  font-size: 0.72rem;
+  color: rgba(116,107,103,0.55);
+  letter-spacing: 0.06em;
+}
+
+/* Back to top */
+.footer__back-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--white);
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(196,142,114,0.35);
+  cursor: pointer;
+  border: none;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 900;
+}
+
+.footer__back-top.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.footer__back-top:hover {
+  background: var(--rose-gold);
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer__brand {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 560px) {
+  .footer__top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer__brand {
+    grid-column: span 1;
+    text-align: center;
+  }
+
+  .footer__monogram {
+    justify-content: center;
+  }
+
+  .footer__socials {
+    justify-content: center;
+  }
+}
