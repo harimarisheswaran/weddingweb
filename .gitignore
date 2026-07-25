@@ -24,3 +24,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# local only notes
+HOSTINGER-DEPLOY.md
+dist-hostinger.zip
+.claude/
