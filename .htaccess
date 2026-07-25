@@ -1,0 +1,28 @@
+# Hostinger clones this repo straight into public_html and serves it as static
+# files. It never runs "npm run build". These rules make Apache serve the
+# prebuilt site in dist/ while leaving the source index.html at the repo root
+# untouched, so "npm run dev" still works locally.
+#
+# Requires Apache with mod_rewrite, which Hostinger shared hosting provides.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Anything already pointing inside dist/ is served as is. This also stops the
+  # rules below from looping.
+  RewriteRule ^dist/ - [L]
+
+  # A request for "/" serves the built entry point, not the source index.html.
+  RewriteRule ^$ dist/index.html [L]
+
+  # Any request that matches a real file inside dist/ is served from dist/.
+  # This is what makes the relative "./assets/..." paths in the built HTML
+  # resolve correctly when the page is served at "/".
+  RewriteCond %{DOCUMENT_ROOT}/dist/$1 -f
+  RewriteRule ^(.+)$ dist/$1 [L]
+
+  # Everything else is treated as a client side route and falls back to the
+  # single page app entry point, so deep links do not 404.
+  RewriteRule ^ dist/index.html [L]
+</IfModule>

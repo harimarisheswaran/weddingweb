@@ -8,7 +8,9 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
-dist
+# dist/ is deliberately NOT ignored. Hostinger clones this repo into
+# public_html and serves it without running a build, so the built site has to
+# be committed. See .htaccess.
 dist-ssr
 *.local
 
