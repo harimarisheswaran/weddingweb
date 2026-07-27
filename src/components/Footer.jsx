@@ -54,14 +54,30 @@ const Footer = () => {
         <div className="footer__top">
           {/* Monogram */}
           <div className="footer__brand">
-            <div className="footer__monogram" aria-label="A and M monogram">
-              <span>A</span>
-              <span className="footer__monogram-amp">&amp;</span>
-              <span>M</span>
+            <div className="footer__monogram-wrap" aria-label="Ethan and Emily monogram logo">
+              <svg className="footer__logo-svg" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                {/* Outer dashed ring */}
+                <circle cx="40" cy="40" r="37" stroke="#C48E72" strokeWidth="0.8" strokeDasharray="2.5 3.5" opacity="0.6"/>
+                {/* Inner solid ring */}
+                <circle cx="40" cy="40" r="30" stroke="#C48E72" strokeWidth="0.5" opacity="0.3"/>
+                {/* E left */}
+                <text x="12" y="48" fontFamily="Georgia, serif" fontSize="24" fontStyle="italic" fontWeight="400" fill="#2B2624" opacity="0.9">E</text>
+                {/* ampersand center */}
+                <text x="33" y="46" fontFamily="Georgia, serif" fontSize="13" fontStyle="italic" fill="#C48E72">&#38;</text>
+                {/* E right */}
+                <text x="45" y="48" fontFamily="Georgia, serif" fontSize="24" fontStyle="italic" fontWeight="400" fill="#2B2624" opacity="0.9">E</text>
+                {/* Top diamond */}
+                <polygon points="40,2 42,5 40,8 38,5" fill="#C48E72" opacity="0.8"/>
+                {/* Bottom diamond */}
+                <polygon points="40,72 42,75 40,78 38,75" fill="#C48E72" opacity="0.8"/>
+                {/* Side dots */}
+                <circle cx="3" cy="40" r="1.5" fill="#C48E72" opacity="0.5"/>
+                <circle cx="77" cy="40" r="1.5" fill="#C48E72" opacity="0.5"/>
+              </svg>
             </div>
-            <h2 className="footer__couple">Aarav &amp; Meera</h2>
+            <h2 className="footer__couple">Ethan &amp; Emily</h2>
             <p className="footer__wedding-date">December 14th, 2026</p>
-            <p className="footer__location">Coimbatore, Tamil Nadu</p>
+            <p className="footer__location">New York, NY</p>
           </div>
 
           {/* Navigation */}
@@ -99,7 +115,7 @@ const Footer = () => {
             </div>
             <p className="footer__social-note">
               Share your photos with us using<br />
-              <span className="footer__hashtag">#AaravMeera2026</span>
+              <span className="footer__hashtag">#EthanEmily2026</span>
             </p>
           </div>
         </div>
@@ -117,7 +133,7 @@ const Footer = () => {
         <div className="footer__bottom">
           <p className="footer__love-text">Made with love for our forever beginning.</p>
           <p className="footer__copy">
-            &copy; {new Date().getFullYear()} Aarav &amp; Meera. All rights reserved.
+            &copy; {new Date().getFullYear()} Ethan &amp; Emily. All rights reserved.
           </p>
         </div>
       </div>

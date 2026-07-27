@@ -20,39 +20,39 @@ const Venue = () => {
               <FiMapPin />
             </div>
 
-            <h3 className="venue__name">Sri Lakshmi Mahal</h3>
-            <p className="venue__address">Coimbatore, Tamil Nadu, India</p>
+            <h3 className="venue__name">The Plaza Hotel</h3>
+            <p className="venue__address">768 5th Ave, New York, NY 10019, USA</p>
 
             <div className="venue__details">
               <div className="venue__detail-item">
                 <FiClock aria-hidden="true" />
                 <div>
                   <span className="venue__detail-label">Ceremony</span>
-                  <span className="venue__detail-value">9:30 AM — Sri Lakshmi Mahal</span>
+                  <span className="venue__detail-value">9:30 AM — The Plaza Hotel</span>
                 </div>
               </div>
               <div className="venue__detail-item">
                 <FiClock aria-hidden="true" />
                 <div>
                   <span className="venue__detail-label">Reception & Dinner</span>
-                  <span className="venue__detail-value">6:30 PM — Grand Convention Centre</span>
+                  <span className="venue__detail-value">6:30 PM — The Grand Ballroom</span>
                 </div>
               </div>
               <div className="venue__detail-item">
                 <FiPhone aria-hidden="true" />
                 <div>
                   <span className="venue__detail-label">Contact</span>
-                  <span className="venue__detail-value">+91 98765 43210</span>
+                  <span className="venue__detail-value">+1 (212) 759-3000</span>
                 </div>
               </div>
             </div>
 
             <a
-              href="https://maps.google.com/?q=Coimbatore+Tamil+Nadu"
+              href="https://maps.google.com/?q=The+Plaza+Hotel+768+5th+Ave+New+York+NY"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary venue__directions-btn"
-              aria-label="Get directions to Sri Lakshmi Mahal"
+              aria-label="Get directions to The Plaza Hotel"
             >
               <FiNavigation aria-hidden="true" />
               Get Directions
@@ -61,10 +61,10 @@ const Venue = () => {
 
           {/* Right — Map Placeholder */}
           <div className="venue__map-wrap reveal-right">
-            <div className="venue__map" role="region" aria-label="Map of Sri Lakshmi Mahal, Coimbatore">
+            <div className="venue__map" role="region" aria-label="Map of The Plaza Hotel, New York">
               <iframe
-                title="Sri Lakshmi Mahal Location Map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125321.46895986!2d76.9255!3d11.0168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859af2f971cb5%3A0x2fc1c81e183ed282!2sCoimbatore%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1690000000000"
+                title="The Plaza Hotel Location Map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.175!2d-73.9754!3d40.7645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258f5b0a19c19%3A0x1e3744e6c08c7a4!2sThe%20Plaza%20Hotel!5e0!3m2!1sen!2sus!4v1690000000000"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}

@@ -27,7 +27,7 @@ const Hero = () => {
       <div className="hero__bg" ref={bgRef}>
         <img
           src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=85&auto=format&fit=crop"
-          alt="Aarav and Meera — romantic couple at sunset in a garden"
+          alt="Ethan and Emily — romantic couple at sunset in a garden"
           className="hero__bg-img"
         />
       </div>
@@ -43,9 +43,9 @@ const Hero = () => {
         <p className="hero__label">We Are Getting Married</p>
 
         <h1 className="hero__title">
-          <span className="hero__title-name">Aarav</span>
+          <span className="hero__title-name">Ethan</span>
           <span className="hero__title-amp">&amp;</span>
-          <span className="hero__title-name">Meera</span>
+          <span className="hero__title-name">Emily</span>
         </h1>
 
         <div className="hero__separator" aria-hidden="true">
@@ -58,7 +58,7 @@ const Hero = () => {
 
         <p className="hero__location">
           <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Coimbatore, Tamil Nadu
+          New York, NY
         </p>
 
         {/* Bottom decorative line */}

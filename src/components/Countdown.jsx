@@ -75,7 +75,7 @@ const Countdown = () => {
           </div>
 
           <p className="countdown__date-text">December 14th, 2026 at 9:30 AM</p>
-          <p className="countdown__location">Coimbatore, Tamil Nadu</p>
+          <p className="countdown__location">New York, NY</p>
         </div>
       </div>
     </section>

@@ -37,7 +37,7 @@ const events = [
     date: 'February 2025',
     title: 'The Proposal',
     story:
-      'Under a sky full of stars, Aarav got down on one knee at a candlelit rooftop in Coimbatore. With tears of joy and a resounding yes, forever began.',
+      'Under a sky full of stars, Ethan got down on one knee at a candlelit rooftop in New York City. With tears of joy and a resounding yes, forever began.',
     img: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=300&q=80&auto=format&fit=crop',
     alt: 'A romantic proposal under the stars',
     side: 'right',

@@ -47,8 +47,22 @@ const Navbar = () => {
     <nav className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`} role="navigation" aria-label="Main navigation">
       <div className="navbar__inner">
         {/* Monogram */}
-        <a href="#home" className="navbar__logo" aria-label="A & M Home" onClick={(e) => { e.preventDefault(); handleNavClick('#home') }}>
-          <span className="navbar__monogram">A <span>&amp;</span> M</span>
+        <a href="#home" className="navbar__logo" aria-label="Ethan &amp; Emily Home" onClick={(e) => { e.preventDefault(); handleNavClick('#home') }}>
+          <svg className="navbar__logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            {/* Outer decorative ring */}
+            <circle cx="32" cy="32" r="29" stroke="currentColor" strokeWidth="0.8" strokeDasharray="2 3" opacity="0.5"/>
+            {/* Inner ring */}
+            <circle cx="32" cy="32" r="24" stroke="currentColor" strokeWidth="0.6" opacity="0.35"/>
+            {/* E left */}
+            <text x="13" y="38" fontFamily="Georgia, serif" fontSize="18" fontStyle="italic" fontWeight="400" fill="currentColor" opacity="0.95">E</text>
+            {/* ampersand */}
+            <text x="27" y="37" fontFamily="Georgia, serif" fontSize="10" fontStyle="italic" fill="#C48E72" opacity="1">&amp;</text>
+            {/* E right */}
+            <text x="36" y="38" fontFamily="Georgia, serif" fontSize="18" fontStyle="italic" fontWeight="400" fill="currentColor" opacity="0.95">E</text>
+            {/* Top decorative dot */}
+            <circle cx="32" cy="4" r="1.5" fill="#C48E72"/>
+            <circle cx="32" cy="60" r="1.5" fill="#C48E72"/>
+          </svg>
         </a>
 
         {/* Desktop Links */}

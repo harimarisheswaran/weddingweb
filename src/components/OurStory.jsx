@@ -34,14 +34,14 @@ const OurStory = () => {
           <div className="story__person story__person--left reveal-left">
             <div className="story__person-inner">
               <span className="story__role">The Bride</span>
-              <h3 className="story__name">Meera Krishnan</h3>
+              <h3 className="story__name">Emily Carter</h3>
               <div className="story__divider">
                 <span></span><span className="story__divider-icon">♥</span><span></span>
               </div>
               <p className="story__bio">
-                Meera is a warm-hearted designer who believes that the most beautiful moments are found in simple things. Her kindness, creativity, and cheerful spirit make every day memorable.
+                Emily is a warm-hearted designer who believes that the most beautiful moments are found in simple things. Her kindness, creativity, and cheerful spirit make every day memorable.
               </p>
-              <div className="story__socials" aria-label="Meera's social media links">
+              <div className="story__socials" aria-label="Emily's social media links">
                 {socialLinks.map((s) => (
                   <a key={s.label} href={s.href} className="story__social-icon" aria-label={s.label}>
                     {s.icon}
@@ -61,7 +61,7 @@ const OurStory = () => {
             <div className="story__photo-wrap">
               <img
                 src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80&auto=format&fit=crop"
-                alt="Aarav and Meera together in a romantic garden setting"
+                alt="Ethan and Emily together in a romantic garden setting"
                 className="story__photo"
                 onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80&auto=format&fit=crop' }}
               />
@@ -79,14 +79,14 @@ const OurStory = () => {
           <div className="story__person story__person--right reveal-right">
             <div className="story__person-inner">
               <span className="story__role">The Groom</span>
-              <h3 className="story__name">Aarav Rajan</h3>
+              <h3 className="story__name">Ethan Brooks</h3>
               <div className="story__divider">
                 <span></span><span className="story__divider-icon">♥</span><span></span>
               </div>
               <p className="story__bio">
-                Aarav is a thoughtful and ambitious developer with a calm personality and a great sense of humour. He values family, friendship, and meaningful moments.
+                Ethan is a thoughtful and ambitious professional with a calm personality and a great sense of humour. He values family, friendship, and meaningful moments.
               </p>
-              <div className="story__socials" aria-label="Aarav's social media links">
+              <div className="story__socials" aria-label="Ethan's social media links">
                 {socialLinks.map((s) => (
                   <a key={s.label} href={s.href} className="story__social-icon" aria-label={s.label}>
                     {s.icon}

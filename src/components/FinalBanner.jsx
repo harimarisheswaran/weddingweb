@@ -23,7 +23,7 @@ const FinalBanner = () => {
         <div className="final-banner__bg" ref={bgRef}>
           <img
             src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=85&auto=format&fit=crop"
-            alt="Aarav and Meera — an elegant couple portrait"
+            alt="Ethan and Emily — an elegant couple portrait"
             className="final-banner__img"
           />
         </div>
@@ -50,9 +50,9 @@ const FinalBanner = () => {
             <span></span><span>◆</span><span></span>
           </div>
 
-          <h2 className="final-banner__names">Aarav &amp; Meera</h2>
+          <h2 className="final-banner__names">Ethan &amp; Emily</h2>
 
-          <p className="final-banner__date">December 14th, 2026 — Coimbatore, Tamil Nadu</p>
+          <p className="final-banner__date">December 14th, 2026 — New York, NY</p>
         </div>
       </div>
     </section>

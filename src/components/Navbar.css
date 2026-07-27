@@ -31,22 +31,21 @@
   text-decoration: none;
 }
 
-.navbar__monogram {
-  font-family: var(--font-serif);
-  font-size: 1.3rem;
-  font-weight: 600;
+.navbar__logo-svg {
+  width: 48px;
+  height: 48px;
   color: var(--white);
-  letter-spacing: 0.1em;
-  transition: color 0.4s ease;
+  transition: color 0.4s ease, transform 0.3s ease;
+  filter: drop-shadow(0 1px 3px rgba(0,0,0,0.18));
 }
 
-.navbar__monogram span {
-  font-style: italic;
-  color: var(--accent);
+.navbar__logo:hover .navbar__logo-svg {
+  transform: scale(1.08) rotate(3deg);
 }
 
-.navbar--scrolled .navbar__monogram {
+.navbar--scrolled .navbar__logo-svg {
   color: var(--heading);
+  filter: none;
 }
 
 /* Desktop Links */

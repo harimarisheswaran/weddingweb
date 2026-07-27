@@ -73,7 +73,7 @@ const RSVP = () => {
             <div className="rsvp__info-img-wrap">
               <img
                 src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80&auto=format&fit=crop"
-                alt="Aarav and Meera — romantic wedding portrait"
+                alt="Ethan and Emily — romantic wedding portrait"
                 className="rsvp__info-img"
               />
               <div className="rsvp__info-img-badge">
@@ -95,7 +95,7 @@ const RSVP = () => {
               </div>
               <div className="rsvp__contact-item">
                 <FiUsers aria-hidden="true" />
-                <span>Sri Lakshmi Mahal, Coimbatore</span>
+                <span>The Plaza Hotel, New York, NY</span>
               </div>
             </div>
           </div>

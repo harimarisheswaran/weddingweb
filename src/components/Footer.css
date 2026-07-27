@@ -29,22 +29,21 @@
   text-align: left;
 }
 
-.footer__monogram {
-  font-family: var(--font-serif);
-  font-size: 2.5rem;
-  font-weight: 400;
-  color: var(--heading);
-  letter-spacing: 0.08em;
-  display: flex;
-  align-items: center;
-  gap: 0.2em;
-  margin-bottom: 0.75rem;
+.footer__monogram-wrap {
+  margin-bottom: 1rem;
 }
 
-.footer__monogram-amp {
-  font-style: italic;
-  color: var(--accent);
-  font-size: 1.2rem;
+.footer__logo-svg {
+  width: 90px;
+  height: 90px;
+  display: block;
+  filter: drop-shadow(0 2px 8px rgba(196, 142, 114, 0.18));
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease;
+}
+
+.footer__logo-svg:hover {
+  transform: rotate(8deg) scale(1.06);
+  filter: drop-shadow(0 4px 14px rgba(196, 142, 114, 0.35));
 }
 
 .footer__couple {
@@ -222,8 +221,14 @@
     text-align: center;
   }
 
-  .footer__monogram {
+  .footer__monogram-wrap {
+    display: flex;
     justify-content: center;
+  }
+
+  .footer__logo-svg {
+    width: 75px;
+    height: 75px;
   }
 
   .footer__socials {
